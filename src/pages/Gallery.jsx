@@ -134,6 +134,7 @@ export default function Gallery() {
                         alt={slide.title}
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                         onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=70'; }}
+                        loading="eager"
                       />
                     </div>
                     <div className="showcase-info">
@@ -218,7 +219,6 @@ export default function Gallery() {
                     alt={img.title}
                     style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                     onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=60'; }}
-                    loading="lazy"
                   />
                   <div className="gallery-item-overlay">
                     <div style={{ color: '#fff', fontFamily: 'var(--font-serif)', fontSize: 15, fontWeight: 400 }}>{img.title}</div>

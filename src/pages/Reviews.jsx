@@ -61,6 +61,7 @@ function ReviewCard({ review }) {
           alt={review.name}
           style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover', flexShrink: 0 }}
           onError={(e) => { e.target.src = `https://i.pravatar.cc/80?u=${review.id}`; }}
+          loading="eager"
         />
         <div style={{ flex: 1 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 4 }}>
