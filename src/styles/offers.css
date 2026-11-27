@@ -1,0 +1,75 @@
+.offer-featured {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 0;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  margin-bottom: 24px;
+  min-height: 280px;
+  background: var(--offer-color);
+  position: relative;
+}
+.offer-featured-content {
+  padding: 48px 48px;
+}
+.offer-featured-image {
+  position: relative;
+  overflow: hidden;
+}
+.offer-featured-image::after {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 80px;
+  background: linear-gradient(to right, var(--offer-color), transparent);
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.offer-card {
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s;
+}
+.offer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.offer-card-top {
+  padding: 24px 24px 20px;
+}
+.offer-card-body {
+  padding: 20px 24px 24px;
+}
+
+.coupon-code-box {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .offer-featured {
+    grid-template-columns: 1fr;
+  }
+  .offer-featured-image {
+    height: 200px;
+  }
+  .offer-featured-image::after {
+    left: 0; right: 0; top: 0;
+    bottom: auto;
+    height: 60px;
+    background: linear-gradient(to bottom, var(--offer-color), transparent);
+    width: auto;
+  }
+  .offer-featured-content {
+    padding: 32px 24px;
+  }
+}

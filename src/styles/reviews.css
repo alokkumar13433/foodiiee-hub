@@ -1,0 +1,35 @@
+.reviews-overview {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  padding: 36px 40px;
+  border: 1px solid var(--border);
+  margin-bottom: 36px;
+}
+.reviews-overview-score {
+  text-align: center;
+  flex-shrink: 0;
+}
+.reviews-overview-dist {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .reviews-overview {
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+  }
+  .reviews-grid { grid-template-columns: 1fr; }
+}
